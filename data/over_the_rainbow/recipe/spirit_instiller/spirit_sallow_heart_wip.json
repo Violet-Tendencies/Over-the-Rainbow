@@ -2,7 +2,7 @@
   "type": "spectrum:spirit_instiller",
   "time": 800,
   "experience": 4.0,
-  "ingredient1": "spectrum:raw_azurite",
+  "ingredient1": "spectrum:pure_azurite",
   "ingredient2": "spectrum:ominous_sapling",
   "center_ingredient": "spectrum:neolith",
   "result": {

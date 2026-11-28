@@ -8,5 +8,5 @@
   "result": {
     "id": "spectrum:ominous_sapling"
   },
-  "required_advancement": "spectrum:create_spectral_shard_wip"
+  "required_advancement": "over_the_rainbow:endgame/create_spectral_shard_wip"
 }

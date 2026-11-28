@@ -20,6 +20,6 @@
       }
     }
   },
-  "required_advancement": "spectrum:create_spectral_shard_wip",
-  "reveal_secret_advancement": "spectrum:create_monstrosity_wip"
+  "required_advancement": "over_the_rainbow:endgame/create_spectral_shard_wip",
+  "reveal_secret_advancement": "over_the_rainbow:hidden/create_monstrosity_wip"
 }
