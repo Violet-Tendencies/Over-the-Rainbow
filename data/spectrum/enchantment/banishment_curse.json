@@ -1,7 +1,7 @@
 ﻿{
   "anvil_cost": 4,
   "description": {
-    "text": "enchantment.over_the_rainbow.banishment_curse"
+    "translate": "enchantment.over_the_rainbow.banishment_curse"
   },
   "effects": {
     "minecraft:damage":[
