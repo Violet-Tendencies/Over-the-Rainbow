@@ -1,5 +1,5 @@
 ﻿{
-  "name": "Banishment.",
+  "name": "book.spectrum.guidebook.the_conservatory.page0.text",
   "icon": {
     "item": "spectrum:radiating_ender"
   },
@@ -14,7 +14,7 @@
       "entry": "spectrum:enchanting/banishment_curse_wip"
     },
     {
-      "entry": "spectrum:enchanting/curse_of_the_void"
+      "entry": "spectrum:enchanting/enchantments/curse_of_the_void"
     }
   ],
   "background_u_index": 0,
