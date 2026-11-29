@@ -17,7 +17,8 @@
       "entry": "spectrum:general/midnight_aberration"
     },
     {
-      "entry": "spectrum:general/stargazing"
+      "entry": "spectrum:general/stargazing",
+      "line_enabled": false
     }
   ],
   "turnin": "spectrum:lategame/collect_aether_vestiges",
