@@ -1,5 +1,5 @@
 ﻿{
-  "name": "book.spectrum.guidebook.monstrosity.page0.title",
+  "name": "book.over_the_rainbow.guidebook.monstrosity.page0.title",
   "icon": "spectrum:monstrosity_head",
   "condition": {
     "type": "modonomicon:advancement",
@@ -23,8 +23,8 @@
     {
       "type": "spectrum:spirit_instiller_crafting",
       "recipe_id": "over_the_rainbow:spirit_instiller/memories/monstrosity/fox_red",
-      "title": "book.spectrum.guidebook.monstrosity.page0.title",
-      "text": "book.spectrum.guidebook.monstrosity.page0.text"
+      "title": "book.over_the_rainbow.guidebook.monstrosity.page0.title",
+      "text": "book.over_the_rainbow.guidebook.monstrosity.page0.text"
     },
     {
       "type": "modonomicon:text",
