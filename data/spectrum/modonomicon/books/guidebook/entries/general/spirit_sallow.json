@@ -1,5 +1,5 @@
 {
-  "name": "Spirit Sallow",
+  "name": "book.spectrum.guidebook.spirit_sallow.page2.title",
   "condition": {
     "type": "modonomicon:advancement",
     "advancement_id": "over_the_rainbow:endgame/create_spectral_shard_wip"
