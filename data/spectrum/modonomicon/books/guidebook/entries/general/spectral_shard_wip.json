@@ -19,6 +19,9 @@
     {
       "entry": "spectrum:general/stargazing",
       "line_enabled": false
+    },
+    {
+      "entry": "spectrum:general/otr_intro"
     }
   ],
   "turnin": "spectrum:lategame/collect_aether_vestiges",

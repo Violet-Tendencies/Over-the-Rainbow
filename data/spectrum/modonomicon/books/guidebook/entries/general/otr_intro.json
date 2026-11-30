@@ -1,0 +1,33 @@
+{
+  "name": "book.spectrum.guidebook.over_the_rainbow_intro.page0.title",
+  "condition": {
+    "type": "modonomicon:advancement",
+    "advancement_id": "spectrum:lategame/collect_aether_vestiges"
+  },
+  "icon": "over_the_rainbow:textures/gui/guidebook/icons/temp_otr_icon.png",
+  "category": "spectrum:general",
+  "hide_while_locked": true,
+  "parents": [],
+  "turnin": "spectrum:lategame/collect_aether_vestiges",
+  "background_u_index": 0,
+  "background_v_index": 4,
+  "x": 16,
+  "y": 8,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "title": "book.spectrum.guidebook.over_the_rainbow_intro.page0.title",
+      "text": "book.spectrum.guidebook.over_the_rainbow_intro.page0.text"
+    },
+    {
+      "type": "modonomicon:text",
+      "title": "book.spectrum.guidebook.over_the_rainbow_intro.page1.title",
+      "text": "book.spectrum.guidebook.over_the_rainbow_intro.page1.text"
+    },
+    {
+      "type": "modonomicon:text",
+      "title": "book.spectrum.guidebook.over_the_rainbow_intro.page2.title",
+      "text": "book.spectrum.guidebook.over_the_rainbow_intro.page2.text"
+    }
+  ]
+}
