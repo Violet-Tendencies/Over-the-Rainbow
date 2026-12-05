@@ -40,8 +40,10 @@
   "book.spectrum.guidebook.over_the_rainbow_intro.page0.text": "Welcome to Over the Rainbow!\\\nThis datapack turned mod turned datapack has the primary goal of adding currently unused items back to Spectrum in order to expand it's endgame!\\\n\\\n*note: the icon for this entry is a temporary placeholder while I work out something more original and unique*",
   "book.spectrum.guidebook.over_the_rainbow_intro.page1.title": "Additions",
   "book.spectrum.guidebook.over_the_rainbow_intro.page1.text": "- Spectral Shard, the zenith of your colorful journey. Most things in this datapack require it.\n- Recipes for Ominous Sapling, Artist's palette, Aether Vestiges, Boss Memories, and more\n- A way to unlock Over- and Conflicted Enchanting\n- 2 original enchantments\\\nand a few things you'll need to uncover for yourself.",
-  "book.spectrum.guidebook.over_the_rainbow_intro.page2.title": "Disclaimers",
-  "book.spectrum.guidebook.over_the_rainbow_intro.page2.text": "This was on the Github but it bears repeating:\\\n\\\n**NO** part of this datapack was made with AI; all errors are human-made!\\\n\\\nAny blocks, items, and entities were already in Spectrum, credit for their creation goes to the wonderful team of creatives who work on it, *NOT* me.",
+  "book.spectrum.guidebook.over_the_rainbow_intro.page2.title": "Credits",
+  "book.spectrum.guidebook.over_the_rainbow_intro.page2.text": "Code - Violet & Mela\\\nArt - Violet & Mela, Incognito",
+  "book.spectrum.guidebook.over_the_rainbow_intro.page3.title": "Disclaimers",
+  "book.spectrum.guidebook.over_the_rainbow_intro.page3.text": "This was on the Github but it bears repeating:\\\n\\\n**NO** part of this datapack was made with AI; all errors are human-made!\\\n\\\nAny blocks, items, and entities were already in Spectrum, credit for their creation goes to the wonderful team of creatives who work on it, *NOT* me.",
   "book.spectrum.guidebook.potion_workshop_reagents.spectral_shard.text": "A volatile and erratic reagent, it seems to randomly do some of the following:\n- makes the potion completely unidentifiable\n- randomizes the potion's color\n- adds anywhere from 0 to 2 positive or negative effects\n\n\n*mistakes were made in learning what this does*",
   "book.spectrum.guidebook.spectral_shard.page0.text": "My first attempt to reach for the stars - long, long ago - was not too successful.\\\n\\\nLooking back, I can only laugh at how simple-minded I was. I've learned a lot and came a long way.\\\n*Now I am here. Take 2, here we go.*",
   "book.spectrum.guidebook.spectral_shard.page1.text": "*The feeling of perfection, this time for real*.",
@@ -61,6 +63,11 @@
   "book.spectrum.guidebook.spirit_sallow.page7.title": "If It Can Exist...",
   "book.spectrum.guidebook.spirit_sallow.page7.text": "*Logs, Azurite, Leaves, and Dirt, respectively.*",
 
+  "credits.note": "THESE ARE NOT USED. These are solely to say exactly what people did, if anyone is curious.",
+  "credits.art": "Violet & Mela, Incognito",
+  "credits.art.palette.incognito": "Topaz, Citrine, Onyx, and Moonstone palettes by Incognito!",
+  "credits.code": "Violet & Mela",
+  
   "enchantment.over_the_rainbow.banishment_curse": "Curse of Banishment",
   "enchantment.over_the_rainbow.barrage": "Barrage",
 

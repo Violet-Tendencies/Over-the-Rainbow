@@ -28,6 +28,11 @@
       "type": "modonomicon:text",
       "title": "book.spectrum.guidebook.over_the_rainbow_intro.page2.title",
       "text": "book.spectrum.guidebook.over_the_rainbow_intro.page2.text"
+    },
+    {
+      "type": "modonomicon:text",
+      "title": "book.spectrum.guidebook.over_the_rainbow_intro.page3.title",
+      "text": "book.spectrum.guidebook.over_the_rainbow_intro.page3.text"
     }
   ]
 }
