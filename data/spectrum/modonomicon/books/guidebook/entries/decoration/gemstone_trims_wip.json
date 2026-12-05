@@ -1,0 +1,124 @@
+﻿{
+  "name": "book.over_the_rainbow.guidebook.gemstone_trims.page0.title",
+  "icon": {
+    "item": "minecraft:netherite_chestplate",
+    "components": {
+      "minecraft:trim": {
+        "material": "over_the_rainbow:topaz",
+        "pattern": "minecraft:shaper"
+      }
+    }
+  },
+  "condition": {
+    "type": "modonomicon:advancement",
+    "advancement_id": "spectrum:unlocks/blocks/cmy_pedestal"
+  },
+  "category": "spectrum:decoration",
+  "hide_while_locked": true,
+  "parents": [
+    {
+      "entry": "spectrum:decoration/shards"
+    }
+  ],
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "y": 4,
+  "x": -1,
+  "turnin": "over_the_rainbow:endgame/create_spectral_shard_wip",
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "item": {
+        "item": "minecraft:smithing_table"
+      },
+      "title": "book.over_the_rainbow.guidebook.gemstone_trims.page0.title",
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page0.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"minecraft:netherite_boots\",components:{trim:{pattern:\"minecraft:shaper\",material:\"minecraft:amethyst\"}}},{count:1,id:\"minecraft:netherite_leggings\",components:{trim:{pattern:\"minecraft:shaper\",material:\"minecraft:amethyst\"}}},{count:1,id:\"minecraft:netherite_chestplate\",components:{trim:{pattern:\"minecraft:shaper\",material:\"minecraft:amethyst\"}}},{count:1,id:\"minecraft:netherite_helmet\",components:{trim:{pattern:\"minecraft:shaper\",material:\"minecraft:amethyst\"}}}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page1.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page1.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"minecraft:netherite_boots\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:topaz\"}}},{count:1,id:\"minecraft:netherite_leggings\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:topaz\"}}},{count:1,id:\"minecraft:netherite_chestplate\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:topaz\"}}},{count:1,id:\"minecraft:netherite_helmet\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:topaz\"}}}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page2.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page2.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"minecraft:netherite_boots\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:citrine\"}}},{count:1,id:\"minecraft:netherite_leggings\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:citrine\"}}},{count:1,id:\"minecraft:netherite_chestplate\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:citrine\"}}},{count:1,id:\"minecraft:netherite_helmet\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:citrine\"}}}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page3.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page3.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:create_onyx_shard"
+      },
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"minecraft:netherite_boots\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:onyx\"}}},{count:1,id:\"minecraft:netherite_leggings\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:onyx\"}}},{count:1,id:\"minecraft:netherite_chestplate\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:onyx\"}}},{count:1,id:\"minecraft:netherite_helmet\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:onyx\"}}}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page4.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page4.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:lategame/collect_moonstone"
+      },
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"minecraft:netherite_boots\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:moonstone\"}}},{count:1,id:\"minecraft:netherite_leggings\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:moonstone\"}}},{count:1,id:\"minecraft:netherite_chestplate\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:moonstone\"}}},{count:1,id:\"minecraft:netherite_helmet\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:moonstone\"}}}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page5.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page5.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "over_the_rainbow:endgame/create_spectral_shard_wip"
+      },
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"minecraft:netherite_boots\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:spectral\"}}},{count:1,id:\"minecraft:netherite_leggings\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:spectral\"}}},{count:1,id:\"minecraft:netherite_chestplate\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:spectral\"}}},{count:1,id:\"minecraft:netherite_helmet\",components:{trim:{pattern:\"minecraft:shaper\",material:\"over_the_rainbow:spectral\"}}}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page6.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page6.text"
+    },
+    {
+      "type": "modonomicon:entity",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:unlocks/equipment/bedrock_tools"
+      },
+      "default_rotation": -5.0,
+      "entity_id": "minecraft:armor_stand{ArmorItems:[{count:1,id:\"spectrum:bedrock_boots\"},{count:1,id:\"spectrum:bedrock_leggings\"},{count:1,id:\"spectrum:bedrock_chestplate\"},{count:1,id:\"spectrum:bedrock_helmet\"}],Invisible:true,NoBasePlate:true}",
+      "name": "book.over_the_rainbow.guidebook.gemstone_trims.page7.title",
+      "offset": 0.0,
+      "rotate": true,
+      "scale": 1.0,
+      "text": "book.over_the_rainbow.guidebook.gemstone_trims.page7.text"
+    }
+  ]
+}

@@ -27,6 +27,22 @@
   "book.spectrum.guidebook.the_conservatory.page0.text": "My lungs are being shredded more with every breath; the air here is as toxic as it is debilitating.\\\n\\\nAt any given moment my body is vivisected almost as quickly as it is put back together.\\\n\\\nI can only look downwards, as to look in any other direction is to stare at that which wants to gouge my eyes out.",
   "book.spectrum.guidebook.the_conservatory.page1.title": "END.",
   "book.spectrum.guidebook.the_conservatory.page1.text": "After an eternity, I had finally come to my senses. I looked around and I was... fine? Whatever, more important questions: where am I and how do I get back?\\\n\\\nLooking further I noticed a small rift behind me, *how convenient*.\\\n\\\nDespite me recovering, every second that passes here makes the clamp around my head tighten.\\\n*I shouldn't be here - not yet*.",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page0.title": "Gemstone Trims",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page0.text": "The gems I have come across along my journey would look *beautiful* adorning my armor, and with a little ingenuity, I can do exactly that!",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page1.title": "Amethyst Trim",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page1.text": "*What a beautiful shade of purple.*",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page2.title": "Topaz Trim",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page2.text": "*Showing the world that I matter!*",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page3.title": "Citrine Trim",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page3.text": "*The armor has a faint hum now...*",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page4.title": "Onyx Trim",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page4.text": "*Oddly perfect*",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page5.title": "Moonstone Trim",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page5.text": "*Oddly imperfect*",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page6.title": "Spectral Trim",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page6.text": "*this Color makes me want to Vomit.*",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page7.title": "Bedrock Armor?",
+  "book.over_the_rainbow.guidebook.gemstone_trims.page7.text": "Sadly, all of the chisels in the world can't break through the reformed bedrock. *Luckily, it looks cool enough that trims aren't needed!*",
   "book.over_the_rainbow.guidebook.memories.page3.text": "Aha! It seems that Spectral Shards are strong enough to resurrect creatures of immense strength!\\\n\\\n*A torturous endeavor for the remembered mob, I'm sure.*\\\n*It's probably best if I don't use this for weaker mobs...*",
   "book.over_the_rainbow.guidebook.monstrosity.page0.title": "Bastardization of \"Life\"",
   "book.over_the_rainbow.guidebook.monstrosity.page0.text": "\\\n\\\nDespite me ***knowing*** this would go horrifically wrong, I still decided to go through with it. I know I have to see it through, but the fear of this \"creation\" is all-consuming.",
@@ -75,5 +91,11 @@
   "over_the_rainbow.recipe.fusion_shrine.explanation.artists_palette": "Ink? Not a problem!",
   "over_the_rainbow.recipe.fusion_shrine.explanation.spectral_shard": "Perfection.",
 
-  "spectrum.rei.potion_workshop_reacting.spectrum.spectral_shard": "Extremely volatile.\nEven perfection has it's faults."
+  "spectrum.rei.potion_workshop_reacting.spectrum.spectral_shard": "Extremely volatile.\nEven perfection has it's faults.",
+
+  "trim_material.over_the_rainbow.citrine": "Citrine Material",
+  "trim_material.over_the_rainbow.moonstone": "Moonstone Material",
+  "trim_material.over_the_rainbow.onyx": "Onyx Material",
+  "trim_material.over_the_rainbow.spectral": "Spectral Material",
+  "trim_material.over_the_rainbow.topaz": "Topaz Material"
 }

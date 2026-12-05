@@ -1,0 +1,9 @@
+﻿{
+  "asset_name": "onyx",
+  "description": {
+    "color": "#303186",
+    "translate": "trim_material.over_the_rainbow.onyx"
+  },
+  "ingredient": "spectrum:onyx_shard",
+  "item_model_index": 0.53
+}

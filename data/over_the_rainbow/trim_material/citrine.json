@@ -1,0 +1,9 @@
+﻿{
+  "asset_name": "citrine",
+  "description": {
+    "color": "#976c1c",
+    "translate": "trim_material.over_the_rainbow.citrine"
+  },
+  "ingredient": "spectrum:citrine_shard",
+  "item_model_index": 0.52
+}

@@ -1,0 +1,9 @@
+﻿{
+  "asset_name": "topaz",
+  "description": {
+    "color": "#3c9adb",
+    "translate": "trim_material.over_the_rainbow.topaz"
+  },
+  "ingredient": "spectrum:topaz_shard",
+  "item_model_index": 0.51
+}
