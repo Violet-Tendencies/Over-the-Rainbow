@@ -15,6 +15,15 @@
   "y": 8,
   "pages": [
     {
+      "type": "spectrum:confirmation_button",
+      "title": "book.spectrum.guidebook.over_the_rainbow_intro.photosensitivity_warning.title",
+      "checked_advancement": "over_the_rainbow:triggers/confirmed_photosensitive",
+      "button_text": "book.spectrum.guidebook.over_the_rainbow_intro.photosensitivity_warning.button_text",
+      "button_text_confirmed": "book.spectrum.guidebook.the_art_of_brewing.drinking_age.button_text_confirmed",
+      "confirmation": "confirm_photosensitive",
+      "text": "book.spectrum.guidebook.over_the_rainbow_intro.photosensitivity_warning.text"
+    },
+    {
       "type": "modonomicon:text",
       "title": "book.spectrum.guidebook.over_the_rainbow_intro.page0.title",
       "text": "book.spectrum.guidebook.over_the_rainbow_intro.page0.text"

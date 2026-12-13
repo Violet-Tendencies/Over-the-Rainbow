@@ -1,0 +1,16 @@
+﻿{
+  "criteria": {
+    "has_enchanted_once_wip": {
+      "trigger": "revelationary:advancement_count",
+      "conditions": {
+        "count": {
+          "min": 1
+        },
+        "advancement_identifiers": [
+          "over_the_rainbow:hidden/create_monstrosity_wip",
+          "over_the_rainbow:triggers/confirmed_photosensitive"
+        ]
+      }
+    }
+  }
+}

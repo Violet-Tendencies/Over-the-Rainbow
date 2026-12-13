@@ -51,9 +51,11 @@ And you'll be good to go! Sadly, I do not know a way around this aside from play
 Before panicking, try `/modonomicon reset spectrum:guidebook` and `/modonomicon reload`, this is due to the guidebook being finicky with advancements being added mid-playthrough. This command will NOT erase any progress you may already have.
 
 ## NOTICES:
+There is a way to access a boss in this datapack that may negatively affect those who are photosensitive. This boss is not integral to this datapack and an option to skip needing to see it to unlock it's associated entries has been provided.
+
 No part of this datapack was created with or by Artificial Intelligence. The creator of this datapack does not support the use of AI in creative works.
 
-The creator of this datapack does not take any credit, in whole or in part, for Spectrum or any items attainable through this modpack. Aside from the singular enchantment, all that was added were recipes to access already existing features.
+The creator of this datapack does not take any credit, in whole or in part, for Spectrum or any items attainable through this modpack. Aside from the new enchantments, all that has been added are recipes to access already existing features.
 
 The creator of this datapack acknowledges the issues with and apologizes preemptively for using the `spectrum` namespace.
 

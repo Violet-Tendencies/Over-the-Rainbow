@@ -1,0 +1,8 @@
+﻿{
+  "criteria": {
+    "confirmed_photosensitive": {
+      "trigger":"spectrum:confirmation_button_pressed",
+      "conditions": { "confirmation": "confirm_photosensitive" }
+    }
+  }
+}

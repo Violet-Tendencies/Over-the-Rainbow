@@ -3,7 +3,7 @@
   "icon": "spectrum:monstrosity_head",
   "condition": {
     "type": "modonomicon:advancement",
-    "advancement_id": "over_the_rainbow:hidden/create_monstrosity_wip"
+    "advancement_id": "over_the_rainbow:hidden/create_monstrosity_page_wip"
   },
   "category": "spectrum:creating_life",
   "hide_while_locked": true,
@@ -17,7 +17,7 @@
   "x": 5,
   "y": 5,
   "turnin": [
-    "over_the_rainbow:hidden/kill_monstrosity_wip"
+    "over_the_rainbow:hidden/kill_monstrosity_page_wip"
   ],
   "pages": [
     {
@@ -31,7 +31,7 @@
       "title": "book.spectrum.guidebook.monstrosity.page1.title",
       "condition": {
         "type": "modonomicon:advancement",
-        "advancement_id": "over_the_rainbow:hidden/hatch_monstrosity_wip"
+        "advancement_id": "over_the_rainbow:hidden/hatch_monstrosity_page_wip"
       },
       "text": "book.spectrum.guidebook.monstrosity.page1.text"
     },
@@ -39,7 +39,7 @@
       "type": "modonomicon:text",
       "condition": {
         "type": "modonomicon:advancement",
-        "advancement_id": "over_the_rainbow:hidden/kill_monstrosity_wip"
+        "advancement_id": "over_the_rainbow:hidden/kill_monstrosity_page_wip"
       },
       "title": "book.spectrum.guidebook.monstrosity.page2.title",
       "text": "book.spectrum.guidebook.monstrosity.page2.text"
